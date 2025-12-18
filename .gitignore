@@ -1,0 +1,10 @@
+# Qt Creator user-specific files
+*.user
+.qtcreator/
+
+# Build directories
+build/
+build-*/
+
+# macOS system files
+.DS_Store
